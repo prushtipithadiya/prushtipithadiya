@@ -15,7 +15,7 @@ I'm a Front End Developer with a strong passion for creating beautiful and user-
 <a href="https://linkedin.com/in/prushti pithadiya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="prushti pithadiya" height="30" width="40" /></a>
 <a href="https://instagram.com/pru_pithadiya007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="pru_pithadiya007" height="30" width="40" /></a>
 <a href="https://medium.com/@prushtipithadiya007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@prushtipithadiya007" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/prushtipithadiya5447" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="prushtipithadiya5447" height="30" width="40" /></a>
+<a href="https://www.youtube.com/@prushtipithadiya5447" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="prushtipithadiya5447" height="30" width="40" /></a>
 </p>
 
 ## Languages and Tools:
